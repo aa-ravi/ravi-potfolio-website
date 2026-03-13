@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ravi | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+  <button class="scroll-to-top" id="scrollToTop">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <header>
+    <nav class="navbars">
+      <a href="#home" class="logo">RA<span>VI</span></a>
+      
+      <div class="nav-center">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+      </div>
+      
+      <div class="nav-right">
+        <button class="theme-toggle-btn" id="themeToggleBtn" title="Toggle Dark/Light Mode">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        
+        <a href="#contact" class="contact-btn">Contact me</a>
+      </div>
+      
+      <button class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+    
+    <div class="mobile-menu" id="mobileMenu">
+      <button class="mobile-close" id="mobileClose">
+        <i class="fas fa-times"></i>
+      </button>
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      
+      <button class="mobile-theme-btn" id="mobileThemeToggleBtn" title="Toggle Dark/Light Mode">
+        <i class="fas fa-moon" id="mobileThemeIcon"></i>
+      </button>
+      
+      <a href="#contact" class="contact-btn" style="margin-top: 10px;">Contact me</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div id="hero-section">
+        <div class="left">
+          <div class="hello-text" data-aos="fade-down" data-aos-delay="100">
+            <span>H</span>
+            <span>e</span>
+            <span>l</span>
+            <span>l</span>
+            <span>o</span>
+            <span>!</span>
+          </div>
+          
+          <h1 data-aos="fade-up" data-aos-delay="200">
+            I'm <span>Ravi,</span><br>
+            Aspiring Full Stack<br>
+            Developer
+          </h1>
+          <p data-aos="fade-up" data-aos-delay="300">Passionate about creating dynamic web applications and solving complex problems through clean code and innovative solutions. Currently seeking opportunities to grow as a Full Stack Developer.</p>
+          <div class="button" data-aos="fade-up" data-aos-delay="400">
+            <a href="#contact" class="primary-btn">Hire Me</a>
+            <a href="assets/cv/ravi.pdf" target="_blank" class="secondary-btn">Download CV</a>
+          </div>
+        </div>
+        <div class="right">
+          <div class="hero-image-container" data-aos="zoom-in" data-aos-delay="500">
+            <div class="geometric-background">
+              <div class="geometric-shape shape-1"></div>
+              <div class="geometric-shape shape-2"></div>
+              <div class="geometric-shape shape-3"></div>
+            </div>
+            
+            <div class="profile-image-wrapper">
+              <div class="profile-image">
+                <img src="assets/img/image.jpeg" alt="Ravi - Aspiring Full Stack Developer">
+              </div>
+            </div>
+            
+            <div class="floating-elements">
+              <div class="floating-element"></div>
+              <div class="floating-element"></div>
+              <div class="floating-element"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="about-section" id="about">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Passionate Full Stack Developer ready to build the future of web applications</p>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-image" data-aos="fade-right" data-aos-delay="200">
+          <img src="assets/img/image.jpeg" alt="Ravi coding">
+        </div>
+        
+        <div class="about-content" data-aos="fade-left" data-aos-delay="300">
+          <span class="fresher-badge">Aspiring Developer</span>
+          <h3>Eager to Build & Innovate</h3>
+          <p>I'm a passionate and dedicated aspiring Full Stack Developer with a strong foundation in modern web technologies. Currently building my expertise through hands-on projects and continuous learning.</p>
+          <p>My journey began with a deep curiosity about how things work on the web. I've since immersed myself in both frontend and backend technologies, creating responsive web applications that solve real-world problems.</p>
+          <p>As a quick learner with strong problem-solving skills, I thrive on challenges and enjoy turning complex requirements into elegant solutions. I'm actively looking for opportunities where I can contribute, learn, and grow as a professional developer.</p>
+          
+          <div class="about-stats">
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+              <div class="stat-number">10+</div>
+              <div class="stat-text">Projects Completed</div>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="500">
+              <div class="stat-number">100%</div>
+              <div class="stat-text">Self-Taught Developer</div>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="600">
+              <div class="stat-number">Always</div>
+              <div class="stat-text">Learning & Growing</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="skills-section" id="skills">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">My Skills</h2>
+        <p class="section-subtitle">Technical skills across modern web development technologies</p>
+      </div>
+      
+      <div class="skills-grid">
+        <div class="skill-category" data-aos="fade-right" data-aos-delay="100">
+          <h3><i class="fas fa-laptop-code"></i> Frontend Development</h3>
+          
+          <div class="skill-item skill-html">
+            <div class="skill-header">
+              <span class="skill-name">HTML</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item skill-css">
+            <div class="skill-header">
+              <span class="skill-name">CSS</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item skill-js">
+            <div class="skill-header">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-percent">60%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item skill-bootstrap">
+            <div class="skill-header">
+              <span class="skill-name">Bootstrap</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item skill-responsive">
+            <div class="skill-header">
+              <span class="skill-name">Responsive Design</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skill-category" data-aos="fade-left" data-aos-delay="200">
+          <h3><i class="fas fa-server"></i> Backend Development</h3>
+          
+          <div class="skill-item skill-javascript">
+            <div class="skill-header">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-percent">60%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item skill-sql">
+            <div class="skill-header">
+              <span class="skill-name">SQL</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item skill-php">
+            <div class="skill-header">
+              <span class="skill-name">PHP</span>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skill-category" data-aos="fade-right" data-aos-delay="300">
+          <h3><i class="fas fa-paint-brush"></i> UI/UX Design</h3>
+          
+          <div class="skill-item skill-figma">
+            <div class="skill-header">
+              <span class="skill-name">Figma</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item skill-photoshop">
+            <div class="skill-header">
+              <span class="skill-name">Photoshop</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item skill-illustrator">
+            <div class="skill-header">
+              <span class="skill-name">Illustrator</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          
+          <div class="skill-item skill-git">
+            <div class="skill-header">
+              <span class="skill-name">Git & GitHub</span>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="education-section" id="education">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Education</h2>
+        <p class="section-subtitle">My academic journey and professional learning path</p>
+      </div>
+      
+      <div class="education-timeline">
+        <div class="education-item" data-aos="fade-right" data-aos-delay="100">
+          <div class="education-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <div class="education-content">
+            <div class="education-year">2024 - present</div>
+            <h3 class="education-degree">Full Stack Web Development</h3>
+            <div class="education-institution">Arena Animation, Kalkaji Branch</div>
+            <p class="education-details">Comprehensive course covering MERN stack, REST APIs, Git, and deployment. Built multiple projects to gain practical experience in full-stack development.</p>
+          </div>
+        </div>
+        
+        <div class="education-item" data-aos="fade-right" data-aos-delay="200">
+          <div class="education-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="education-content">
+            <div class="education-year">2023 - Present</div>
+            <h3 class="education-degree">B.Com (2nd Year)</h3>
+            <div class="education-institution">Delhi University (School of Open Learning)</div>
+            <p class="education-details">Currently pursuing graduation while simultaneously building my development skills through self-learning and projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="projects-container" id="projects">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">My Portfolio</h2>
+        <p class="section-subtitle">Projects showcasing full-stack development capabilities</p>
+      </div>
+
+      <div class="project-grid">
+        <div class="card" data-aos="flip-left" data-aos-delay="100">
+          <div class="card-img-wrapper">
+            <img src="assets/img/space.png" alt="Space Odyssey">
+          </div>
+          <div class="card-body">
+            <div class="tag">single page web-site</div>
+            <h3>Space Odyssey</h3>
+            <p>Space Odyssey is a visually rich single-page website inspired by space exploration. It features a futuristic dark UI with sections for missions, technologies, galleries, and testimonials.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+            </div>
+            <div class="btn-group">
+              <a href="https://aa-ravi.github.io/WebPageChallenge/" class="btn btn-primary">View Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-aos="flip-left" data-aos-delay="200">
+          <div class="card-img-wrapper">
+            <img src="assets/img/mobile-app.png" alt="sukh-sewa">
+          </div>
+          <div class="card-body">
+            <div class="tag">Mobile App</div>
+            <h3>Sukh Sewa</h3>
+            <p>HomeEase is a mobile platform designed to connect households with vetted domestic helpers: maids, cooks, babysitters, and elder-care professionals.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">Figma</span>
+            </div>
+            <div class="btn-group">
+              <a href="https://www.figma.com/proto/DqkLhs0a5gkGUnv5JPLWeB/shuk-sewa?node-id=29-67&starting-point-node-id=29%3A216" class="btn btn-primary">View Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-aos="flip-left" data-aos-delay="300">
+          <div class="card-img-wrapper">
+            <img src="assets/img/component.png">
+          </div>
+          <div class="card-body">
+            <div class="tag">Login Page</div>
+            <h3>Web Component</h3>
+            <p>Login Page Component is a modular authentication interface built with modern frontend practices. It includes form validation structure, responsive layout, and reusable styling, making it easy to integrate into larger web applications.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+            </div>
+            <div class="btn-group">
+              <a href="https://aa-ravi.github.io/WebpageComponent/" class="btn btn-primary">View Live Demo</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card" data-aos="flip-left" data-aos-delay="100">
+          <div class="card-img-wrapper">
+            <img src="assets/img/sukh-sewa.png" alt="Blog Platform">
+          </div>
+          <div class="card-body">
+            <div class="tag">Case Study</div>
+            <h3>Sukh Sewa</h3>
+            <p>Feature-rich blogging platform with markdown editor, user authentication, comment system, and admin dashboard.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">figma</span>
+            </div>
+            <div class="btn-group">
+              <a href="https://www.figma.com/proto/DqkLhs0a5gkGUnv5JPLWeB/shuk-sewa?node-id=526-1407&p=f&t=WuLwSw7cSsw8KZ7S-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=526%3A1407" class="btn btn-primary">View Case Study</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card" data-aos="flip-left" data-aos-delay="200">
+          <div class="card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600" alt="Portfolio Website">
+          </div>
+          <div class="card-body">
+            <div class="tag">Frontend</div>
+            <h3>Developer Portfolio</h3>
+            <p>Responsive portfolio website with smooth animations, project showcase, contact form, and dark/light mode.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">AOS.js</span>
+            </div>
+            <div class="btn-group">
+              <a href="#" class="btn btn-primary">View Live Demo</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card" data-aos="flip-left" data-aos-delay="300">
+          <div class="card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1587560699334-cc4ff634909a?q=80&w=600" alt="Chat Application">
+          </div>
+          <div class="card-body">
+            <div class="tag">Real-time</div>
+            <h3>Chat Application</h3>
+            <p>Real-time chat application with user authentication, private messaging, file sharing, and online status indicators.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">WebSockets</span>
+            </div>
+            <div class="btn-group">
+              <a href="#" class="btn btn-primary">View Live Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="contact-section" id="contact">
+      <div class="contact-container">
+        <div class="section-header" data-aos="fade-up">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Looking for opportunities to grow as a developer. Let's connect!</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info" data-aos="fade-right" data-aos-delay="200">
+            <div class="info-item">
+              <div class="icon-box">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="info-content">
+                <h4>Email Me</h4>
+                <a href="mailto:ravi.developer@email.com">prototyperavi@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="icon-box">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="info-content">
+                <h4>Call Me</h4>
+                <p>+91 8929920046</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="icon-box">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div class="info-content">
+                <h4>GitHub</h4>
+                <a href="https://github.com/" target="_blank">https://github.com/</a>
+              </div>
+            </div>
+
+            <div class="social-wrapper">
+              <h4>Social Profiles</h4>
+              <div class="social-icons">
+                <a href="#" target="_blank" class="social-link github" title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" target="_blank" class="social-link linkedin" title="LinkedIn">
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" target="_blank" class="social-link twitter" title="Twitter">
+                  <i class="fab fa-twitter"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-container" data-aos="fade-left" data-aos-delay="300">
+            <form class="contact-form" id="contactForm">
+              <div class="form-group" data-aos="fade-left" data-aos-delay="400">
+                <input type="text" placeholder="Your Name" required>
+              </div>
+              <div class="form-group" data-aos="fade-left" data-aos-delay="500">
+                <input type="email" placeholder="Your Email" required>
+              </div>
+              <div class="form-group" data-aos="fade-left" data-aos-delay="600">
+                <input type="text" placeholder="Subject" required>
+              </div>
+              <div class="form-group" data-aos="fade-left" data-aos-delay="700">
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="submit-btn" data-aos="fade-up" data-aos-delay="800">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="custom-footer">
+    <div class="custom-footer-container">
+      <div class="footer-content">
+        <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="footer-logo">RA<span>VI</span></h3>
+          <p class="footer-text">
+            Aspiring Full Stack Developer specializing in building modern web applications with HTML, CSS, JavaScript, PHP, and MySQL. Passionate about creating innovative digital solutions.
+          </p>
+          <div class="footer-socials" data-aos="fade-up" data-aos-delay="200">
+            <a href="#" class="footer-social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="footer-social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="footer-social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="footer-social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-links-container" data-aos="fade-up" data-aos-delay="300">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact" data-aos="fade-up" data-aos-delay="400">
+        <i class="fas fa-envelope"></i> prototyperavi@gmail.com | 
+        <i class="fas fa-phone"></i> +91 8929980046 |
+        <i class="fab fa-linkedin"></i> Prototype Ravi
+      </div>
+
+      <div class="footer-bottom" data-aos="fade-up" data-aos-delay="500">
+        <p>&copy; 2026 Ravi. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+      offset: 100,
+      delay: 100
+    });
+
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileClose = document.getElementById('mobileClose');
+    
+    menuToggle.addEventListener('click', function() {
+      mobileMenu.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+    
+    mobileClose.addEventListener('click', function() {
+      mobileMenu.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    });
+    
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', function() {
+        mobileMenu.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      });
+    });
+    
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        if (this.getAttribute('href') === '#') return;
+        
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+        
+        if (targetElement) {
+          const headerOffset = 80;
+          const elementPosition = targetElement.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+          
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+    
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const name = this.querySelector('input[type="text"]').value;
+      const email = this.querySelector('input[type="email"]').value;
+      const message = this.querySelector('textarea').value;
+      
+      alert(`Thank you ${name}! Your message has been sent. I'll get back to you at ${email} soon.`);
+      
+      this.reset();
+    });
+    
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const themeIcon = document.getElementById('themeIcon');
+    const mobileThemeToggleBtn = document.getElementById('mobileThemeToggleBtn');
+    const mobileThemeIcon = document.getElementById('mobileThemeIcon');
+    
+    const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
+    const currentTheme = localStorage.getItem('theme');
+    
+    if (currentTheme === 'dark' || (!currentTheme && prefersDarkScheme.matches)) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      themeIcon.className = 'fas fa-sun';
+      if (mobileThemeIcon) mobileThemeIcon.className = 'fas fa-sun';
+    } else {
+      themeIcon.className = 'fas fa-moon';
+      if (mobileThemeIcon) mobileThemeIcon.className = 'fas fa-moon';
+    }
+    
+    themeToggleBtn.addEventListener('click', function() {
+      if (document.documentElement.getAttribute('data-theme') === 'dark') {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('theme', 'light');
+        themeIcon.className = 'fas fa-moon';
+        if (mobileThemeIcon) mobileThemeIcon.className = 'fas fa-moon';
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('theme', 'dark');
+        themeIcon.className = 'fas fa-sun';
+        if (mobileThemeIcon) mobileThemeIcon.className = 'fas fa-sun';
+      }
+    });
+    
+    if (mobileThemeToggleBtn) {
+      mobileThemeToggleBtn.addEventListener('click', function() {
+        if (document.documentElement.getAttribute('data-theme') === 'dark') {
+          document.documentElement.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'light');
+          themeIcon.className = 'fas fa-moon';
+          mobileThemeIcon.className = 'fas fa-moon';
+        } else {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+          themeIcon.className = 'fas fa-sun';
+          mobileThemeIcon.className = 'fas fa-sun';
+        }
+      });
+    }
+    
+    const scrollToTopBtn = document.getElementById('scrollToTop');
+    
+    window.addEventListener('scroll', function() {
+      if (window.pageYOffset > 300) {
+        scrollToTopBtn.classList.add('show');
+      } else {
+        scrollToTopBtn.classList.remove('show');
+      }
+    });
+    
+    scrollToTopBtn.addEventListener('click', function() {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+    
+    const sections = document.querySelectorAll('section[id], #home');
+    const navLinks = document.querySelectorAll('.nav-center a, .mobile-menu a');
+    
+    const updateActiveLink = () => {
+      let current = '';
+      
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        
+        if (scrollY >= (sectionTop - 200)) {
+          current = section.getAttribute('id');
+        }
+      });
+      
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        const href = link.getAttribute('href');
+        if (href && href.substring(1) === current) {
+          link.classList.add('active');
+        }
+      });
+    };
+    
+    window.addEventListener('scroll', updateActiveLink);
+    window.addEventListener('load', updateActiveLink);
+    
+    const skillItems = document.querySelectorAll('.skill-item');
+    
+    const animateProgressBars = () => {
+      skillItems.forEach(item => {
+        const itemPosition = item.getBoundingClientRect().top;
+        const screenPosition = window.innerHeight / 1.2;
+        
+        if (itemPosition < screenPosition) {
+          item.classList.add('animated');
+        }
+      });
+    };
+    
+    window.addEventListener('load', animateProgressBars);
+    window.addEventListener('scroll', animateProgressBars);
+  </script>
+</body>
+</html>
